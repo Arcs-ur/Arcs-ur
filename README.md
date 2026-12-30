@@ -34,7 +34,7 @@ Under Review · First Author
 
 **[CodeGenGuard: A Robust Watermark for Code Generation Models](https://iclr.cc/virtual/2026/poster/10009225)**
 
-<img src="assets/logos/iclr.svg" width="24" height="20" alt="ICLR logo" align="absmiddle" /> ICLR 2026 · Core Contributor
+<img src="assets/logos/iclr.svg" width="24" height="20" alt="ICLR logo" align="absmiddle" /> ICLR 2026 · Contributor
 
 ## Experience
 
