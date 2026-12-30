@@ -39,7 +39,6 @@ Under Review · First Author
 ## Experience
 
 <img src="assets/logos/bytedance.svg" width="20" height="20" alt="Bytedance logo" align="absmiddle" /> **Bytedance, Seed Horizon RL Data, Coding agent**<br />
-Worked with [Chenxin An](https://chenxinan-fdu.github.io) and Mingxuan Ying
 
 <img src="assets/logos/microsoft.svg" width="20" height="20" alt="Microsoft logo" align="absmiddle" /> **Microsoft, STCA MSAI Core Science, Post-training of Reasoning Model & Benchmarking**<br />
 Worked with [Haoyi Xiong](https://scholar.google.com/citations?user=f_Kcie0AAAAJ&hl=en) and [Bin Benjamin Zhu](https://scholar.google.com/citations?user=zyXRIGgAAAAJ&hl=en)
